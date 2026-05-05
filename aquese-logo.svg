@@ -1,0 +1,58 @@
+<svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg" width="600" height="200">
+  <defs>
+    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#60a5fa"/>
+      <stop offset="100%" style="stop-color:#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="iconGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#93c5fd"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background: deep navy -->
+  <rect width="600" height="200" fill="#0d1b3e"/>
+
+  <!-- Geometric icon: two overlapping hexagon-derived shapes suggesting connectivity/flow -->
+  <!-- Outer hex ring -->
+  <polygon
+    points="72,40 100,25 128,40 128,70 100,85 72,70"
+    fill="none"
+    stroke="url(#iconGrad)"
+    stroke-width="3"
+    opacity="0.9"/>
+
+  <!-- Inner filled hex -->
+  <polygon
+    points="82,52 100,42 118,52 118,68 100,78 82,68"
+    fill="url(#iconGrad2)"
+    opacity="0.85"/>
+
+  <!-- Inner dot -->
+  <circle cx="100" cy="60" r="7" fill="#0d1b3e"/>
+  <circle cx="100" cy="60" r="4" fill="#93c5fd" opacity="0.95"/>
+
+  <!-- Thin accent line between icon and wordmark -->
+  <line x1="148" y1="35" x2="148" y2="125" stroke="#1d4ed8" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Wordmark: white, clean, weighted -->
+  <text
+    x="172"
+    y="76"
+    font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif"
+    font-size="52"
+    font-weight="600"
+    letter-spacing="-0.5"
+    fill="#ffffff">Aquese</text>
+
+  <!-- Tagline -->
+  <text
+    x="173"
+    y="104"
+    font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif"
+    font-size="13"
+    font-weight="400"
+    letter-spacing="3.5"
+    fill="#60a5fa"
+    opacity="0.85">INTERNAL PLATFORM</text>
+</svg>
